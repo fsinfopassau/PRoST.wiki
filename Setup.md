@@ -1,11 +1,11 @@
-# Setup
-
 Für das Aufsetzen von PRoST ist eine **Datenbank** und **LDAP**-Verbindung zur Nutzerauthenifizierung nötig.
 In der gegebenen [Docker-Compose](#Docker-Compose) sind **MariaDB** und **OpenLDAP** bereits vorkonfiguriert (Bei Bedarf durch eigene Dienste Austauschen).
 
-## Docker-Compose
+# Docker-Compose
 
-[Compose-Datei]() auf Host-System erstellen und anpassen. 
+Compose-Data auf Host-System erstellen und anpassen.
+
+Es kann diese Vorlage oder die des [Main-Branches](https://github.com/fsinfopassau/PRoST/blob/main/docker-compose.yml) verwendet werden. 
 ```yml
 version: '3.0'  
 
@@ -33,7 +33,7 @@ services:
       DB_URL: localhost:3306
       DB_USER: admin
       DB_PASSWORD: password
-	ports:  
+      ports:  
       - "8081:8081"  
     networks:
       - prost  
@@ -73,16 +73,16 @@ networks:
   prost:
 ```
 
-### Environment-Variables
+## Environment-Variables
 
-#### Frontend Build
+### Frontend Build
 
 | Variable       | Beschreibung                                                              | Default               |
 | -------------- | ------------------------------------------------------------------------- | --------------------- |
 | VITE_API_URL   | Die URL unter der die Backend-API bereitgestellt wird                     | http://localhost:8081 |
 | VITE_BASE_PATH | Der Webseiten-Pfad unter der die Seite bereitgestellt wird (z. B. /prost) |                       |
 
-#### Backend
+### Backend
 
 | Variable           | Beschreibung                                       | Default                                               |
 | ------------------ | -------------------------------------------------- | ----------------------------------------------------- |
@@ -96,14 +96,14 @@ networks:
 | DB_USER            | DB Nutzer                                          | admin                                                 |
 | DB_PASSWORD        | DB Passwort                                        | password                                              |
 
-## Erste Schritte
+# Erste Schritte
 Nach aufsetzen der Compose mit
 ```bash
 docker compose up --build
 ```
 kann das Einrichten beginnen.
 
-### Anmeldung
+## Anmeldung
 Die Anmeldung, unter `localhost/prost` (Port 80) oder einer, durch einen Reverse-Proxy, bereitgestellten URL, erfolgt über Basic-Auth und einem von 3 vorkonfigurierten Nutzern.
 
 | Nutzername | Passwort           | LDAP-Gruppen        |

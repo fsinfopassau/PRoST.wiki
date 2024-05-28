@@ -1,5 +1,4 @@
-# Features
-## Kaufen
+# Kaufen
 ![](buy-menu.png)
 *Bild: Die [Nutzerkarte](#Nutzerkarte) und alle verfügbaren Gegenstände*
 
@@ -8,7 +7,7 @@
 - Der [Kiosk](#Kiosk)-Nutzer und Administratoren können im Namen von anderen Nutzern Käufe tätigen. (Diese tauchen entsprechend in der Kaufhistorie auf)
 - Jeder Kauf ist mit einem Eintrag in der [Kaufhistorie](#Kaufhistorie) und damit auch [Transaktionshistorie](#Transaktionshistorie) verknüpft
 
-## Kiosk
+# Kiosk
 ![](user-select-view.png)
 *Bild: Nutzerauswahl und Nutzersuchleiste*
 
@@ -17,7 +16,17 @@
 - Eine Nutzerauswahl leitet direkt zum Kaufmenü für diesen Nutzer weiter.
 - Wenn eine Wartung des Geräts durchgeführt werden muss, kann der Nutzer unter drücken der `F8`-Taste abgemeldet werden. 
 
-## Kaufhistorie
+## Theme
+- Durch klicken auf das Bier-Icon kann das Theme rotiert werden.
+- Aktuell gibt es 2 Themes:
+  - Lila
+  - Blau (Fachschafts blau)
+- **IN ARBEIT** - An bestimmten Tagen im Jahr werden einzelne Themes ohne Deaktivierungsmöglichkeit angewendet:
+  - Pi Day (04. März)
+  - Mario Day (10. März)
+  - Star Wars (04. Mai)
+
+# Kaufhistorie
 ![](buy-history.png)
 *Bild: Name, Gesamtbetrag, Anzahl der gekauften Gegenstände, Gegenstand Anzeigename (bei fehlendem Gegenstand wird ID verwendet), Zeitstempel.*
 
@@ -25,7 +34,7 @@
 - Einträge können nicht gelöscht werden!
 - Bei Preisänderungen oder Löschung von Nutzer/Gegenstand bleibt der ursprüngliche Preis in älteren Einträgen erhalten (siehe Bild).
 
-## Transaktionshistorie
+# Transaktionshistorie
 ![](transaction-history.png)
 *Bild: Zeitstempel, Transaktionsart, authentifizierter Nutzer, Empfänger, Betrag (+ vorheriger Kontostand bei Änderung)*
 
@@ -37,11 +46,11 @@
 	- CHANGE: Wenn Ein Administrator das Guthaben des Empfängers ändert. Vorheriger Kontostand wird angezeigt (siehe Bild).
 - Der authentifizierte Nutzer (Nutzer-ID in Klammern) entspricht dem angemeldeten Nutzer, unter dem die Transaktion getätigt wurde.
 
-## Rechnungen
+# Rechnungen
 ![](invoice-display.png)
 *Bild: Sichtbarkeit der Rechnung, Informationselement, Nutzername, Gegenstandsanzahl, Gesamtschulden, Zeitstempel*
 
-Bei clicken auf das Informationsicon werden folgende Details zur Rechnung angezeigt:
+Bei klicken auf das Informationsicon werden folgende Details zur Rechnung angezeigt:
 
 ![](invoice-details.png)
 *Bild: Nutzername & ID, Einzelne Gegenstände (Name, Anzahl, Kaufpreis, Gesamtpreis), Rechnungszeitraum, Kontostand zum Zeitpunkt der Rechnung*
@@ -51,7 +60,7 @@ Bei clicken auf das Informationsicon werden folgende Details zur Rechnung angeze
 - Es wird der Kontostand zum Zeitpunkt der Abrechnung angezeigt (Kann sich über andere Transaktionstypen zusätzlich geändert haben => Siehe [Transaktionshistorie](#Transaktionshistorie)).
 - Sobald eine Rechnung per Mail ("Brief" statt "Auge"-Icon bei Sichtbarkeit) verschickt wurde kann sie nicht mehr gelöscht werden.
 
-## Nutzerkarte
+# Nutzerkarte
 ![](user-display-card.png)
 *Bild: Nutzername, diverse Statistik-Emojis, aktuelles Level, level-Fortschrittsanzeige, Letzte 3 Käufe, Kontostand*
 
@@ -59,33 +68,33 @@ Bei clicken auf das Informationsicon werden folgende Details zur Rechnung angeze
 - Es werden die bis zu 3 letzten Käufe des Nutzers angezeigt
 - Der Gesamtkontostand entspricht bei Beträgen <0 den Schulden beziehungsweise bei >0 dem Guthaben bei der Kaffekasse.
 
-### Level
+## Level
 Das Levelsystem (Zahl "9" und Fortschrittleiste) ist eine direkte Abbildung der Gesamtausgaben des jeweiligen Nutzers.
 - Ein Level entsprich 5€ an Ausgaben.
 - Jeder Nutzer beginnt bei Level 1 (0€ Ausgaben -> Level 1)
 
-## Statistiken
+# Statistiken
 ![](statistics-view.png)
 *Bild: Sprungbrett zu allen Nutzerkarten & größtem Alkoholiker, die 10 letzten Käufe, Allgemeines, Rangliste, etc.*
 
 - Unter Allgemein finden sich Gesamtinformationen über das System (Nutzer, Budget, Gegenstände, etc.)
 
-## Administration
+# Administration
 - Die maximale Präzision für alle Geldbeträge liegt bei 2 Nachkommastellen (Centbeträge).
 - Die meisten Eingabefelder werden grün bei korrekten und rot bei inkorrekten Eingaben.
 
-### Rechnungen
+## Rechnungen
 ![](invoice-admin-view.png)
 *Bild: Nutzersuchleiste, Mailfilter, Auswahlboxen, Löschelement, Sendeelement, Erstellelement*
 
 - Die Suchleiste benötigt eine **exakte Eingabe** der gesuchten **NutzerID**.
-- Der Mailfilter hat 3 Positionen (Neutral, Gesendet, Nicht gesendet), zwischen denen durch clicken rotiert werden kann.
+- Der Mailfilter hat 3 Positionen (Neutral, Gesendet, Nicht gesendet), zwischen denen durch klicken rotiert werden kann.
 - Rechnungs-Leisten können als orange markiert werden, wenn die Rechnung keine neuen Gegenstände zum abrechnen enthält.
 - Die erste Auswahlbox wählt alle sichtbaren Elemente aus, alle können zusätzlich einzeln aus/entwählt werden.
 - Ausgewählte Elemente können mit dem Löschelement gelöscht und mit dem Sendelement per Mail verschickt werden.
 	- Beim Löschen von Rechnungen, die neue unversendete Rechnungen desselben Nutzers zur verfügung haben, werden die Gegenstände zu der neueren Rechnung hinzugefügt.
 	- Wenn das Versenden einer Mail fehlschlägt, wird diese trotzdem als öffentlich (oranges "Auge"-Icon) markiert und für den Nutzer sichtbar gemacht. 
-- Nach clicken auf das Erstellelement öffnet sich ein Dialog:
+- Nach klicken auf das Erstellelement öffnet sich ein Dialog:
 
 ![](invoice-creation-details.png)
 *Bild: Auswahlboxen, Namen, Kontostand*
@@ -94,7 +103,7 @@ Das Levelsystem (Zahl "9" und Fortschrittleiste) ist eine direkte Abbildung der 
 	- Deaktivierte Nutzer werden durch ein Schloss angezeigt (siehe Bild).
 - Auch hier können alle möglichen Nutzer gleichzeitig ausgewählt werden.
 
-### Nutzer
+## Nutzer
 ![](user-admin-view.png)
 *Bild: Nutzersuchleiste, Erstellelement, Bearbeitungsmoduselement, Nutzeradminkarte*
 
@@ -106,9 +115,9 @@ Das Levelsystem (Zahl "9" und Fortschrittleiste) ist eine direkte Abbildung der 
 	- Kontostand
 	- Konto-Einzahl-Feld + Knopf
 - Das Einzahl feld nimmt nur positive Werte über 0 bis 50€ entgegen.
-- Beim clicken auf den Knopf des Bearbeitungsmodus werden alle Nutzeradminkarten durch [Nutzerbearbeitungskarten](Nutzer Bearbeiten)
+- Beim klicken auf den Knopf des Bearbeitungsmodus werden alle Nutzeradminkarten durch [Nutzerbearbeitungskarten](Nutzer Bearbeiten)
 
-#### Nutzer Bearbeiten
+### Nutzer Bearbeiten
 ![](user-admin-view-edit.png)
 *Bild: Nutzer-ID, Aktivierungstoggle, Löschknopf, Bearbeitungsfelder (Level, Namen, Mail-Adresse, Kontostand*
 
@@ -124,9 +133,9 @@ Das Levelsystem (Zahl "9" und Fortschrittleiste) ist eine direkte Abbildung der 
 	- Email-Adresse
 	- Kontostand (Änderungen tauchen in der [Transaktionshistorie](#Transaktionshistorie) auf)
 
-Beim clicken auf den Erstellknopf erscheint ein Dialog für neue Nutzer
+Beim klicken auf den Erstellknopf erscheint ein Dialog für neue Nutzer
 
-#### Neue Nutzer
+### Nutzer erstellen
 ![](user-creation-view.png)
 *Bild: Nutzer-ID, Name, Mail, Gesamtausgabe*
 
@@ -141,18 +150,21 @@ Beim clicken auf den Erstellknopf erscheint ein Dialog für neue Nutzer
 	- Wird bei Freilassen automatisch auf 0 gesetzt.
 	- Nur positive Beträge möglich.
 
-### Gegenstände
+## Gegenstände
 ![](item-admin-view.png)
 *Bild: Gegenstand-Suchleiste, Erstellelement, Gegenstand-Admin-Karte*
 
-- Ähnlich zur [Bearbeitungs-Anzei der Nutzer](#Nutzer) können auch hier:
+- Bei der Gegenstands-Admin-Karte kann, ähnlich zur [Bearbeitungs-Anzeige der Nutzer](#Nutzer), auch hier:
 	- Gegenstände Aktiviert/Deaktiviert werden
 	- Gegenstände Gelöscht werden
 	- Name geändert werden
-	- die Kategorien geändert werden
-	- die Preise geändert werden
+	- Die Kategorien geändert werden
+	- Die Preise geändert werden
+    - Das Anzeigebild des Gegenstands geändert werden
+- Durch klicken auf das Anzeigebild kann ein `.png`,`.jpg/.jpeg`oder`.gif` ausgewählt werden.
 
 
+### Gegenstände erstellen
 ![](item-creation-view.png)
 *Bild: Gegenstand-ID, Kategorie, Anzeigename, Preis*
 
