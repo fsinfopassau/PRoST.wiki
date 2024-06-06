@@ -9,7 +9,9 @@ Nutzer der Gruppe `fsinfo` werden als **Standardnutzer** behandelt und können i
 - Die globalen **Ranglisten** & persönliche **Statistiken/Errungenschaften** einsehen.
 
 # Kiosk
-`kiosk` ist die Gruppe, die den Nutzer des Kiosk beschreibt. Sie sollte in der Regel einen Service-Account gegeben werden und an keine Person.
+Jeder Service-Account wird automatisch als Kiosk-authentifiziert. Die Rolle `kiosk` kann auch zusätzlich an normale Nutzer vergeben werden, sodass diese sich als prost-kiosk anmelden können.
+> Rollen sind bei Service-Accounts nicht relevant
+
 Geräte, auf denen Nutzer dieser Gruppe angemeldet sind, sollten außerhalb der Wartung **nur über Touch** bedienbar sein.
 Nutzer dieser Gruppe können im angemeldeten Zustand:
 - Gegenstände **im Namen aller** aktiven Nutzer **kaufen**.
