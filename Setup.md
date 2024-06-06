@@ -84,17 +84,19 @@ networks:
 
 ### Backend
 
-| Variable           | Beschreibung                                       | Default                                               |
-| ------------------ | -------------------------------------------------- | ----------------------------------------------------- |
-| LDAP_URI           | Vollständige ldap-uri                              | ldap://ldap:1389/dc=fsinfo,dc=fim,dc=uni-passau,dc=de |
-| PORT               | der Port unter der das Backend bereitgestellt wird | 8081                                                  |
-| MAIL_USER_NAME     | Email Nutzername                                   |                                                       |
-| MAIL_USER_PASSWORD | Password der Mail-Anbindung                        |                                                       |
-| MAIL_HOST_NAME     | Pfad zum SMTP Mailserver                           |                                                       |
-| MAIL_HOST_PORT     | Port zum Mailserver                                |                                                       |
-| DB_URL             | URI zur DB                                         | mariadb:3306                                          |
-| DB_USER            | DB Nutzer                                          | admin                                                 |
-| DB_PASSWORD        | DB Passwort                                        | password                                              |
+| Variable            | Beschreibung                                                | Default                                               |
+|---------------------|-------------------------------------------------------------|-------------------------------------------------------|
+| LDAP_URI            | Vollständige ldap-uri                                       | ldap://ldap:1389/dc=fsinfo,dc=fim,dc=uni-passau,dc=de |
+| PORT                | der Port unter der das Backend bereitgestellt wird          | 8081                                                  |
+| MAIL_USER_NAME      | Email Nutzername                                            | Username                                              |
+| MAIL_USER_PASSWORD  | Password der Mail-Anbindung                                 | Password                                              |
+| MAIL_SENDER_ADDR    | Senderadresse, von der die Mail ausgeht                     | Username                                              |
+| MAIL_HOST_NAME      | Pfad zum SMTP Mailserver                                    | smtp.test.com                                         |
+| MAIL_HOST_PORT      | Port zum Mailserver                                         | 587                                                   |
+| MAIL_COOLDOWN       | Cooldown bis zur nächsten Mail desselben Empfängers (in ms) | 60000                                                 |
+| DB_URL              | URI zur DB                                                  | mariadb:3306                                          |
+| DB_USER             | DB Nutzer                                                   | admin                                                 |
+| DB_PASSWORD         | DB Passwort                                                 | password                                              |
 
 # Erste Schritte
 Nach aufsetzen der Compose mit
