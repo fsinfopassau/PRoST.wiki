@@ -7,11 +7,10 @@ Diese Hinweise gelten für alle registrierten Nutzer der "PRoST"-Systems.
 ## § 1 Verantwortliche
  
 Inhaber & zuständig für die Verwaltung des Systems ist **Mirjam Deml**.
-Beauftragte für die Erhebung, Verarbeitung und Speicherung der Daten ist das Administratoren-Team der FSinfo der Uni Passau.
+Beauftragte für die Erhebung, Verarbeitung und Speicherung der Daten ist das **Administratoren-Team der FSinfo der Uni Passau**.
 
 - Das System wird privat verwaltet, zur Verfügung gestellt und ist nicht öffentlich oder dritten zugänglich.
 - Zugang zum System haben von den Verantwortlichen ausgewählte Personen.
-- Aus diesen Gründen müssen das System und deren Verantwortliche nicht mit der DSGVO im Einklang stehen.
 
 ## § 2 Erhobene und verarbeitete Daten
 
