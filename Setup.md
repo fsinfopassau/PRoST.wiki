@@ -91,20 +91,22 @@ networks:
 
 | Variable           | Beschreibung                                                                                                                        | Default                                               |
 |--------------------|-------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
-| LDAP_URI           | Vollständige ldap-uri                                                                                                               | ldap://ldap:1389/dc=fsinfo,dc=fim,dc=uni-passau,dc=de |
-| PORT               | der Port unter der das Backend bereitgestellt wird                                                                                  | 8081                                                  |
 | ALLOWED_ORIGINS    | Erlaubte Origins                                                                                                                    | *,localhost                                           |
-| LOGGING_LEVEL      | [Spring-Logging-Level](https://docs.spring.io/spring-boot/docs/1.2.1.RELEASE/reference/htmlsingle/#boot-features-custom-log-levels) | INFO                                                  |
-| MAIL_USER_NAME     | Email Nutzername                                                                                                                    |                                                       |
-| MAIL_USER_PASSWORD | Password der Mail-Anbindung                                                                                                         |                                                       |
-| MAIL_SENDER_ADDR   | Senderadresse, von der die Mail ausgeht                                                                                             | addr@test.com                                         |
-| MAIL_HOST_NAME     | Pfad zum SMTP Mailserver                                                                                                            | smtp.test.com                                         |
-| MAIL_USE_SSL       | Gibt an, ob SSL und TLS verwendet werden (true,false)                                                                               | true                                                  |
-| MAIL_HOST_PORT     | Port zum Mailserver                                                                                                                 | 587                                                   |
-| MAIL_COOLDOWN      | Cooldown bis zur nächsten Mail desselben Empfängers (in ms)                                                                         | 60000                                                 |
+| DB_NAME            | DB Name                                                                                                                             | PRoST_SQL                                             |
+| DB_PASSWORD        | DB Passwort                                                                                                                         | password                                              |
 | DB_URL             | URI zur DB                                                                                                                          | mariadb:3306                                          |
 | DB_USER            | DB Nutzer                                                                                                                           | admin                                                 |
-| DB_PASSWORD        | DB Passwort                                                                                                                         | password                                              |
+| LDAP_URI           | Vollständige ldap-uri                                                                                                               | ldap://ldap:1389/dc=fsinfo,dc=fim,dc=uni-passau,dc=de |
+| LOGGING_LEVEL      | [Spring-Logging-Level](https://docs.spring.io/spring-boot/docs/1.2.1.RELEASE/reference/htmlsingle/#boot-features-custom-log-levels) | INFO                                                  |
+| MAIL_COOLDOWN      | Cooldown bis zur nächsten Mail desselben Empfängers (in ms)                                                                         | 60000                                                 |
+| MAIL_HOST_NAME     | Pfad zum SMTP Mailserver                                                                                                            | smtp.test.com                                         |
+| MAIL_HOST_PORT     | Port zum Mailserver                                                                                                                 | 587                                                   |
+| MAIL_SENDER_ADDR   | Senderadresse, von der die Mail ausgeht                                                                                             | addr@test.com                                         |
+| MAIL_USE_SSL       | Gibt an, ob SSL und TLS verwendet werden (true,false)                                                                               | true                                                  |
+| MAIL_USER_NAME     | Email Nutzername                                                                                                                    |                                                       |
+| MAIL_USER_PASSWORD | Password der Mail-Anbindung                                                                                                         |                                                       |
+| PORT               | der Port unter der das Backend bereitgestellt wird                                                                                  | 8081                                                  |
+| ZONE_ID            | Zeitzoneneinstellung für Metriken                                                                                                   | Europe/Berlin                                         |
 
 # Erste Schritte
 

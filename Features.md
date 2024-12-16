@@ -4,15 +4,16 @@
 
 - Aktivierte Nutzer können beliebig freigeschaltene Gegenstände kaufen.
 - Es können bis zu 10 Gegenstände des selben Typs in einer Transaktion gekauft werden.
-- Der [Kiosk](#Kiosk)-Nutzer und Administratoren können im Namen von anderen Nutzern Käufe tätigen. (Diese tauchen entsprechend in der Kaufhistorie auf)
+- Der [Kiosk](#Kiosk) kann im Namen von anderen Nutzern, solange die Nutzer den Kiosk aktiviert haben, Käufe tätigen.
 - Jeder Kauf ist mit einem Eintrag in der [Kaufhistorie](#Kaufhistorie) und damit auch [Transaktionshistorie](#Transaktionshistorie) verknüpft
 
 # Kiosk
 ![](user-select-view.png)
 *Bild: Nutzerauswahl und Nutzersuchleiste*
 
-- Kiosk-Geräte können laufen unter einem Kiosk-Nutzer
+- Kiosk-Geräte laufen unter einem Kiosk-Nutzer.
 - Diese Geräte können im angemeldeten Zustand einen Nutzer auswählen und für diesen Gegenstände kaufen.
+- Deaktivierte und Versteckte Nutzer werden nicht angezeigt.
 - Eine Nutzerauswahl leitet direkt zum Kaufmenü für diesen Nutzer weiter.
 - Wenn eine Wartung des Geräts durchgeführt werden muss, kann der Nutzer unter drücken der `F8`-Taste abgemeldet werden. 
 
@@ -75,9 +76,12 @@ Das Levelsystem (Zahl "9" und Fortschrittleiste) ist eine direkte Abbildung der 
 
 # Statistiken
 ![](statistics-view.png)
-*Bild: Sprungbrett zu allen Nutzerkarten & größtem Alkoholiker, die 10 letzten Käufe, Allgemeines, Rangliste, etc.*
+*Bild: Systemweite Statistiken. Die 10 letzten Käufe, Gesamtguthaben, Rangliste, etc.*
 
-- Unter Allgemein finden sich Gesamtinformationen über das System (Nutzer, Budget, Gegenstände, etc.)
+- Für die Statistiken werden die Historie und Nutzerprofile ausgewertet.
+- Versteckte Nutzer fließen Anonym in die Metriken ein.
+- Statistiken/Metriken können nach Komplett, die letzten 7 Tage oder 30 Tage angezeigt werden.
+- Weitere Statistik-Seiten sind `Nutzer` und `Gegenstände`.
 
 # Administration
 - Die maximale Präzision für alle Geldbeträge liegt bei 2 Nachkommastellen (Centbeträge).
@@ -132,6 +136,8 @@ Das Levelsystem (Zahl "9" und Fortschrittleiste) ist eine direkte Abbildung der 
 	- Name
 	- Email-Adresse
 	- Kontostand (Änderungen tauchen in der [Transaktionshistorie](#Transaktionshistorie) auf)
+    - Kiosk (Kann mit Kiosk einkaufen oder nicht)
+    - Versteckt (Sind Profil und statistiken öffentlich einsehbar)
 
 Beim klicken auf den Erstellknopf erscheint ein Dialog für neue Nutzer
 
